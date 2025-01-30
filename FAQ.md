@@ -22,8 +22,8 @@ In my case, it was:
 - Synology (DS920+, but any nas that supports containers will be fine too)
 - Raspberry Pi 4 B (+ USB->SATA adapter, external SSD drive)
 
-### Why don't you use Homeassistant?
-Don't get me wrong, the Homeassistant is perfect for someone who wants to control everything in his house or for more complex scenarios with Node-Red or just host everything in their own environment off the internet.
+### Why don't you use Home Assistant?
+Don't get me wrong, the Home Assistant is perfect for someone who wants to control everything in his house or for more complex scenarios with Node-Red or just host everything in their own environment off the internet.
 
 I'm perfectly satisfied with some external IoT services combined with Google Home. But running a whole platform like HA to do only one simple thing?
 
