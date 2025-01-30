@@ -1,4 +1,3 @@
-# Environment vars
 I don't describe all the parameters - most of them are self-explanatory. These few are the most important:
 
 |Option|Comment|Example|
