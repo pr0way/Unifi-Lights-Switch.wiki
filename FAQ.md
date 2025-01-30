@@ -22,5 +22,15 @@ In my case, it was:
 - Synology (DS920+, but any nas that supports containers will be fine too)
 - Raspberry Pi 4 B (+ USB->SATA adapter, external SSD drive)
 
+### Why don't you use Homeassistant?
+Don't get me wrong, the Homeassistant is perfect for someone who wants to control everything in his house or for more complex scenarios with Node-Red or just host everything in their own environment off the internet.
+
+I'm perfectly satisfied with some external IoT services combined with Google Home. But running a whole platform like HA to do only one simple thing?
+
+### Did you know that Ubiquity offers a service to host the controller externally?
+Yes, I did. The downside of this approach is a monthly fee - unnecessary costs.
+
+I'm fine with keeping some things outside of my home network. For example, relays were configured this way with Supla Cloud from the beginning. But at the same time, I can't imagine some things like the WiFi controller (more critical from my perspective) hosted externally.
+
 ### Step-by-step guide for Unifi API, Supla?
 Too much time it took me to write down all that stuff up to this point but someday maybe I add something like that here. But if you have enough knowledge to run this project up, I'm almost sure that you make it with easy.
